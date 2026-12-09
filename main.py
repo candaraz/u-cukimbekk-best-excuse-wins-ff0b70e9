@@ -1,8 +1,8 @@
 import os
 
 ENTRY = (
-    "I missed the deadline because I finished at 4:57, told Dave 'done,' "
-    "celebrated 20 minutes, then realised I never pressed send."
+    "I missed the deadline because my toddler hid my laptop charger "
+    "in the cereal box and charged me two biscuits for its location."
 )
 
 
